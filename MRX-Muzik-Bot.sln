@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MRX-Muzik-Bot", "MRX-Muzik-Bot.csproj", "{B077D2AF-CBDC-2A4C-6288-0F89B1C69A3E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B077D2AF-CBDC-2A4C-6288-0F89B1C69A3E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B077D2AF-CBDC-2A4C-6288-0F89B1C69A3E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B077D2AF-CBDC-2A4C-6288-0F89B1C69A3E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B077D2AF-CBDC-2A4C-6288-0F89B1C69A3E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FA667D89-8C73-45A1-BB5A-C42973B47518}
+	EndGlobalSection
+EndGlobal
